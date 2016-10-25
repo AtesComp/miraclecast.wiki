@@ -4,4 +4,4 @@
         $ sudo miracle-sinkctl --log-level trace |& sink.log
         $ sudo journal -f |& tee journal.log
 
-add wifid.log, sink.log and journal.log to a zip and upload to a new or existing issue
+add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue
