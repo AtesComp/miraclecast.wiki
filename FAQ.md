@@ -1,0 +1,5 @@
+* My setup didn't work, how can I send info about my system?
+
+        $ sudo miracle-wifid --log-level trace |& tee wifid.log
+        $ sudo miracle-sinkctl --log-level trace |& sink.log
+        $ sudo journal -f |& tee journal.log
