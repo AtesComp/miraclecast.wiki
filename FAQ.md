@@ -1,4 +1,4 @@
-* My setup didn't work, how can I send info about my system?
+* [My setup didn't work, how can I send info about my system?](#log-for-support)
 
 a
 
