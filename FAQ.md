@@ -1,5 +1,40 @@
 * [My setup didn't work, how can I send info about my system?](#log-for-support)
 
+a
+a
+a
+a
+a
+a
+a
+
+a
+a
+a
+a
+a
+a
+a
+a
+
+a
+a
+a
+a
+a
+a
+a
+
+a
+a
+a
+a
+a
+a
+a
+a
+a
+
 * [My setup didn't work, how can I send info about my system?](#log-for-support)
 
         $ sudo journalctl -f |& tee journal.log
