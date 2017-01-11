@@ -1,7 +1,7 @@
 * My setup didn't work, how can I send info about my system?
 
+        $ sudo journalctl -f |& tee journal.log
         $ sudo miracle-wifid --log-level trace |& tee wifid.log
         $ sudo miracle-sinkctl --log-level trace |& tee sink.log
-        $ sudo journalctl -f |& tee journal.log
 
 add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue
