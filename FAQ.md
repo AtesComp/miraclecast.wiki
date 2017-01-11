@@ -62,7 +62,7 @@ a
 
 a
 
-* [My setup didn't work, how can I send info about my system?](#log-for-support)
+* [My setup didn't work, how can I send info about my system?](https://github.com/albfan/miraclecast/wiki/FAQ#log-for-support)
 
 
         $ sudo journalctl -f |& tee journal.log
