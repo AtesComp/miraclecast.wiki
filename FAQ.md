@@ -1,6 +1,6 @@
-* My setup didn't work, how can I send info about my system?[Log for support](#log-for-support)
+* My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
 
-## Log for support
+#### Log for support
 
         $ sudo journalctl -f |& tee journal.log
         $ sudo miracle-wifid --log-level trace |& tee wifid.log
