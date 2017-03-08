@@ -10,3 +10,17 @@
 add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue. Is handy to include exact command line used `miracle-wifid --log-level trace` `miracle-sinkctl --log-level trace run 3` etc. 
 
 #### Ubuntu requirements
+
+    - ubuntu-restricted-extras
+    - gstreamer1.0
+    - libglib2.0-dev 
+    - libreadline-dev
+    - libudev-dev
+    - libsystemd-dev
+    - libusb-dev
+    - build-essential
+
+optional:
+    - git
+    - check
+    - cmake
