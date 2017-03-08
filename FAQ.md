@@ -21,6 +21,7 @@ add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or ex
     - build-essential
 
 optional:
+
     - git
     - check
     - cmake
