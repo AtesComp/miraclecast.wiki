@@ -9,6 +9,12 @@
 
 add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue. Is handy to include exact command line used `miracle-wifid --log-level trace` `miracle-sinkctl --log-level trace run 3` etc. 
 
+Security concerns: If you're afraid to upload your mac address on logs, add this filter before tee
+
+    sed 's/..:..:..:..:..:../00:00:00:00:00:00/g'
+
+to hide your mac address.
+
 #### Ubuntu requirements
 
     - ubuntu-restricted-extras
