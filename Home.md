@@ -1,9 +1,7 @@
 Welcome to the miraclecast wiki!
 
-[[Internals]]
-
-[[Managing connection]]
-
-[[Configuration]]
-
-[[FAQ]]
+- [[Building]] How to build miraclecast
+- [[Internals]] executables avaliable and features provided
+- [[Managing connection]] 
+- [[Configuration]] How to configure miraclecast
+- [[FAQ]] Frequently asked questions
