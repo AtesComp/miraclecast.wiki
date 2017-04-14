@@ -9,16 +9,16 @@ You have a series of options to build miraclecast. Each one is feature complete 
         $ make install
 
 - cmake:
-
-        $ cmake .
+        $ mkdir build && cd build
+        $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr
         $ make
         $ make install
 
 - meson:
 
-        $ meson build
+        $ meson build --prefix=/usr --sysconfdir=/etc
         $ cd build
-        $ ninja build
+        $ ninja
         $ ninja test
         $ ninja install
 
