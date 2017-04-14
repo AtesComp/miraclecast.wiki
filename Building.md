@@ -9,6 +9,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
         $ make install
 
 - cmake:
+
         $ mkdir build && cd build
         $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr
         $ make
