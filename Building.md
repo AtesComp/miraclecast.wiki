@@ -5,19 +5,21 @@ You have a series of options to build miraclecast. Each one is feature complete 
 - autotools:
     
         $ ./autogen.sh
+        $ mkdir build
+        $ ../configure
         $ make
         $ make install
 
 - cmake:
 
         $ mkdir build && cd build
-        $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+        $ cmake .. 
         $ make
         $ make install
 
 - meson:
 
-        $ meson build --prefix=/usr --sysconfdir=/etc
+        $ meson build --sysconfdir=/etc
         $ cd build
         $ ninja
         $ ninja test
@@ -36,3 +38,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
 - In cmake remember to remove CMakeCache.txt or cmake . will not regenerate Makefiles
 
 - Meson build use mesontest --wrap <executable> to run test with specific executable. Use that to pass test with valgrind
+
+- By default all will be installed in /usr/local. if you want to install in standard /usr path add `--prefix=/usr` to `autogen.sh` or `meson build`. For cmake use `-DCMAKE_INSTALL_PREFIX=/usr` 
+
+- Install step may require root privileges. This is commonly solved using `sudo`
