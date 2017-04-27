@@ -5,6 +5,7 @@ Wireless Adapters
 |----------|---------------|-----------|------------|-------|-----------|-------------|-----------------|----|------|
 | TP-LINK  | TL-WN722N     | USB       | 802.11n    | 2.4G  | 150Mbps   | Linux 4.4+  | ath9k_htc (nl80211) + firmware-atheros | GO, client | |
 | Intel    | 7260 (rev 63) | PCI       | 802.11ac   | 2.4G, 5G | 867Mbps   | Linux 4.4+  | iwlmvm/iwlwifi (nl80211) + firmware-iwlwifi | GO, client, device | |
+| Alfa     | AWUS036NHA    | USB       | 802.11n    | 2.4G  | 150Mbps   | Linux 4.9   |   ath9k_htc (nl80211) + firmware-atheros | GO, client, device | |
 
 Phones
 ----------------
