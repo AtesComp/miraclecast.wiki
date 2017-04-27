@@ -8,9 +8,9 @@ Wireless Adapters
 
 Phone
 ----------------
-| Vender   | Model         | OS           | Source | Sink |
-|----------|---------------|--------------|--------|------|
-| HTC      | HTC 10        | Android 6, 7 |   v    |   v  |
+| Vender   | Model         | OS           | Source       | Sink |
+|----------|---------------|--------------|--------------|------|
+| HTC      | HTC 10        | Android 6, 7 | v (built-in) | v (WiFi-Display and Miracast Player app from Google Play) |
 
 TV
 ----------------
