@@ -8,13 +8,13 @@ Wireless Adapters
 
 Phone
 ----------------
-| Vender   | Model         | OS           | 
-|----------|---------------|--------------|
-| HTC      | HTC 10        | Android 6, 7 |
+| Vender   | Model         | OS           | Source | Sink |
+|----------|---------------|--------------|--------|------|
+| HTC      | HTC 10        | Android 6, 7 |   v    |   v  |
 
 TV
 ----------------
 
-| Vender   | Model         | OS           | 
-|----------|---------------|--------------|
-| Xiaomi   | Mi TV (?)     | Android (?)  |
+| Vender   | Model         | OS           | Source | Sink | 
+|----------|---------------|--------------|--------|------|
+| Xiaomi   | Mi TV (?)     | Android (?)  |        |  v   |
