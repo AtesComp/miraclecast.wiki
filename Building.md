@@ -6,7 +6,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
     
         $ ./autogen.sh
         $ mkdir build
-        $ ../configure
+        $ ./configure
         $ make
         $ make install
 
