@@ -31,4 +31,6 @@ Control a dedicated local sink via MiracleCast.
 
    external-player option allows to change the player used by miraclecast. Is a wrapper that receives the params avaliable on miraclecast. You can create yours and play stream as you want. See an example wrapping vlc
 
+    RUN="vlc rtp://@:$PORT"
+
     https://github.com/albfan/miraclecast/blob/master/res/miracle-vlc#L66
