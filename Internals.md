@@ -10,3 +10,7 @@ With [WIP tree](https://github.com/albfan/miraclecast/pull/172), source side fun
 - [[miracle-dispd]]: Is a daemon which maintains WiFi-Display session(s) and spawn `gstencoder` to stream your screen and audio to the sink.
 - [[miracle-dispctl]]: Is a front-end to control `miracle-wifid` and `miracle-dispd` for user to establish WiFi-Display session(s).
 - [[gstencoder]]: Encode your screen and/or audio then stream to sink.
+
+[WIP tree](https://github.com/albfan/miraclecast/pull/172) also added DBus and systemd service files for `miracle-wifid` and `miracle-dispd`, this way, the two daemons can be launched on-demand (eg. by running `miracle-dispctl`).
+
+In the systemd service files, unused caps are removed to reduce attach surface (further fine grained permission control are needed), if any `EPERM` error encountered, try to relax it from `miracle-wifid.service` or `miracle-dispd.service`.
