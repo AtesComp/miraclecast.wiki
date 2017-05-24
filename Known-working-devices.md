@@ -25,6 +25,7 @@ TVs
 
 OS
 ----------------
-| Vendor   | Model         | OS           | Source | Sink | 
+| Vendor   | Model         | OS           | Source | Sink |
+|----------|---------------|--------------|--------|------| 
 |Microsoft | 10            |Windows       |✓ (built-in)| | 
 |*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast | 
