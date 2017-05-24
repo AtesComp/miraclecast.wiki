@@ -13,7 +13,7 @@ Phones
 |----------|---------------|--------------|--------------|------|-------------|
 | HTC      | HTC 10        | Android 6, 7 | ✓ (built-in) | ✓ (WiFi-Display and Miracast Player app from Google Play) | ✓ |
 | Motorola | Moto X (2013) | Android 5.1  | ✓ (built-in) | ✓ (WiFi-Display and Miracast Player app from Google Play) | ✓ |
-
+| Samsung  | Galaxy IV     | Android 5.0.5  | ✓ (built-in) | ✓ (WiFi-Display and Miracast Player app from Google Play) | ✓ |
 * Multi-modes means the wireless adapter can do Internet surfing and miracast projecting simultaneously.
 
 TVs
@@ -22,3 +22,9 @@ TVs
 | Vendor   | Model         | OS           | Source | Sink | 
 |----------|---------------|--------------|--------|------|
 | Xiaomi   | Mi TV (?)     | Android (?)  |        |  ✓   |
+
+OS
+----------------
+| Vendor   | Model         | OS           | Source | Sink | 
+|Microsoft | 10            |Windows       |✓ (built-in)| | 
+|*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast | 
