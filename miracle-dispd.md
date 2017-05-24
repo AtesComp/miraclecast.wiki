@@ -3,4 +3,4 @@ Runs as a DBus activated systemd service to provides WiFi-Display source side fu
 * Wait for RTSP connection request from sink after a P2P group formed
     * Exchange caps with sink
     * Establish WiFi-Display session
-        * Finally, start `gstencoder` to stream your screen and audio
+        * Finally, start [[gstencoder]] to stream your screen and audio
