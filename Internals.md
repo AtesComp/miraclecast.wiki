@@ -5,4 +5,8 @@ miracast specification is implemented on miraclecast by:
 - [[miracle-wifictl]]: Is a controller connected to `miracle-wifid` to use miraclecast as source (implementation not finished) 
 - [[miracle-gst]] and [[gstplayer]]: Players for streamed video
 - [[miracle-uibcctl]]: Is a controller runned in parallel with `gstplayer` to send input events
-  
+
+With [WIP tree](https://github.com/albfan/miraclecast/pull/172), source side functionalities are implemented by:
+- [[miracle-dispd]]: Is a daemon which maintains WiFi-Display session(s) and spawn `gstencoder` to stream your screen and audio to the sink.
+- [[miracle-dispctl]]: Is a front-end to control `miracle-wifid` and `miracle-dispd` for user to establish WiFi-Display session(s).
+- [[gstencoder]]: Encode your screen and/or audio then stream to sink.
