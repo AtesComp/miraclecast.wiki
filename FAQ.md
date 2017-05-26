@@ -3,9 +3,9 @@
 
 #### Log for support
 
-        $ sudo journalctl -f |& tee journal.log
-        $ sudo miracle-wifid --log-level trace |& tee wifid.log
-        $ sudo miracle-sinkctl --log-level trace --log-journal-level trace |& tee sink.log
+    $ sudo journalctl -f |& tee journal.log
+    $ sudo miracle-wifid --log-level trace |& tee wifid.log
+    $ sudo miracle-sinkctl --log-level trace --log-journal-level trace |& tee sink.log
 
 add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue. Is handy to include exact command line used `miracle-wifid --log-level trace` `miracle-sinkctl --log-level trace run 3` etc. 
 
@@ -14,6 +14,10 @@ Security concerns: If you're afraid to upload your mac address on logs, add this
     sed 's/..:..:..:..:..:../00:00:00:00:00:00/g'
 
 to hide your mac address.
+
+To provide logs for dbus you can use
+
+    $ sudo dbus-monitor --system |& tee dbus.log
 
 #### Ubuntu requirements
 
