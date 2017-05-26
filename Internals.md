@@ -21,7 +21,7 @@ With [WIP source implementation](https://github.com/albfan/miraclecast/pull/172)
 
 [WIP source implementation](https://github.com/albfan/miraclecast/pull/172) also added DBus and systemd service files for `miracle-wifid` and `miracle-dispd`, this way, the two daemons can be launched on-demand (eg. by running `miracle-dispctl`).
 
-In the systemd service files, unused caps are removed to reduce attach surface (further fine grained permission control are needed), if any `EPERM` error encountered, try to relax it from `miracle-wifid.service` or `miracle-dispd.service`.
+In the systemd service files, unused caps are dropped (further fine grained permission control are needed), if any `EPERM` error encountered, try to relax it from `miracle-wifid.service` or `miracle-dispd.service`. `miracle-dipsd` also switches to the user who request to establish WiFi-Display session (the user who owns the display session) and restricts it to gain new caps by `prctl()`.
 
 ### Windows compatibility
 
