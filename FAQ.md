@@ -1,6 +1,6 @@
 * My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
 * What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
-* Is my hardware supported? [Checking hardware](does-my-hardware-supports-miraclecast-requirements)
+* Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
 
 #### Does my hardware supports miraclecast requirements:
 
