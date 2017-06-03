@@ -17,9 +17,23 @@ To install you need to write it to an sdcard:
 
         $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
 
-It should run out of the box
+[more info](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=46911)
+
+>It should run out of the box
 
 ## Usage
+
+>If you have an raspberry pi 1 or 2 and a wifi-direct usb dongle you can config kernel doing:
+
+- edit kernel config
+
+        $ sudo vi /boot/config.txt
+
+- add this line
+
+     kernel=kernel7.img
+
+[more info](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=101122)
 
 At this time raspberry has an arch arm distro with mate desktop (gtk2).
 
