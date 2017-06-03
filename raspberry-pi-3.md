@@ -18,7 +18,11 @@ To install you need to write it to an sdcard:
 - write image to sdcard
 
         $ sudo su -
-        $ gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
+        $ gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk
+
+> If you want to see progress install pv
+
+        $ gzip -dc archarm230716.gz | pv -s $(du -sb archarm230716.gz | awk '{ print $1}') | dd bs=4M of=/dev/mmcblk
 
 [more info](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=46911)
 
