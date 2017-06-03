@@ -2,6 +2,7 @@
 * What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
 * Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
+* Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -45,3 +46,21 @@ optional:
 ### Raspberry pi instructions
 
 See details on [[raspberry pi 3]]
+
+### Bring down wifi interfaces
+
+    Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy)
+
+Means that interface used by miraclecast is not ready to use. Normally that means that something (many times miraclecast) left an wireless interface configured without p2p
+
+Check if something restarted normal wifi config. It's easy to detect because wpa_supplicant spawned by miracast has a control interface socket configured by '-C /run/miracle/wifi/...' and wpa_supplicant by network managers normally was a '-u' (dbus interface)
+
+Depending on your system there will be a series of services and target that tries to reconfig wpa_supplicant if you just kill it:
+
+    $ sudo systemctl stop NetworkManager
+    $ sudo systemctl stop network
+
+one of them should work. You can enable again after use miraclecast with:
+
+    $ sudo systemctl start NetworkManager
+    $ sudo systemctl start network 
