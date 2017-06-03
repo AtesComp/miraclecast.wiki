@@ -1,0 +1,65 @@
+# Running on raspberry pi 3
+
+## Install
+
+There's a ready to go image on [raspberry pi image](https://drive.google.com/open?id=0B6La7AoEnzRBQy04S0ZBMXF2R28)
+
+To install you need to write it to an sdcard:
+- download file
+- check your sdcard dev with:
+    $ df -h
+- write image to sdcard
+    $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
+
+It should run out of the box
+
+## Usage
+
+At this time raspberry has an arch arm distro with mate desktop (gtk2).
+
+- user: alarm
+- pass: alarm
+
+it is added to sudoers.
+
+For package managing I have added yaourt, a package manager for AUR (Arch linux user repository).
+
+To update miraclecast you just need to do:
+
+    $ yaourt -S miraclecast
+
+that uses my AUR repo https://aur.archlinux.org/packages/miraclecast/ which is tied to master branch 
+
+See yaourt is configured to don't ask anything http://kissmyarch.blogspot.com.es/2012/05/two-simple-yaourt-tips.html.
+
+It has ssh and vnc enabled from boot. You can see what net raspberry gets with: 
+
+    $ nmap -p 22 --open -sV 192.168.0.0/24
+    $ nmap -p 5900 --open -sV 192.168.0.0/24
+
+> See 192.168.0 depends on your net config
+
+connect through ssh or vnc is a easy way to interact with raspberry pi at this time, but you can always plug raspberry to a monitor and operate with a usb keyboard and mouse.
+
+Once connected run miraclecast commands as usual
+
+    $ sudo miracle-wifid
+    $ sudo miracle-sinkctl
+
+and run the interface it detects
+
+miraclecast on raspberry pi3
+
+![raspberry pi 3 screenshot ](https://cloud.githubusercontent.com/assets/220968/16713135/fbe61b04-469d-11e6-8054-db58f1f8f22b.png)
+
+## Notes
+
+If for whatever reason it doesn't work check if wlan0 is not up with
+
+    $ ifconfig
+
+and if it does bring it down:
+
+    $ sudo ifconfig wlan0 down
+
+> This is an annoying bug that makes miraclecast start wlan0 and p2p-dev-wlan0-0 but not bring wlan0 down when disconnect. Help wanted
