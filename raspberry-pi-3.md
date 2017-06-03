@@ -55,6 +55,8 @@ To update miraclecast you just need to do:
 
     $ yaourt -S miraclecast
 
+> Do it at least at first install of image to stay up to date
+
 that uses my AUR repo https://aur.archlinux.org/packages/miraclecast/ which is tied to master branch 
 
 See yaourt is configured to don't ask anything http://kissmyarch.blogspot.com.es/2012/05/two-simple-yaourt-tips.html.
