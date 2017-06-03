@@ -51,7 +51,7 @@ See details on [[raspberry pi 3]]
 
     Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy)
 
-Means that interface used by miraclecast is not ready to use. Normally that means that something (many times miraclecast) left an wireless interface configured without p2p
+Means that interface used by miraclecast is not ready to use. Normally that means that something (many times miraclecast) left a wireless interface configured without p2p
 
 Check if something restarted normal wifi config. It's easy to detect because wpa_supplicant spawned by miracast has a control interface socket configured by '-C /run/miracle/wifi/...' and wpa_supplicant by network managers normally was a '-u' (dbus interface)
 
