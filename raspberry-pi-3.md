@@ -11,11 +11,11 @@ To install you need to write it to an sdcard:
 - download file
 - check your sdcard dev with:
 
-    $ df -h
+        $ df -h
 
 - write image to sdcard
 
-    $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
+        $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
 
 It should run out of the box
 
