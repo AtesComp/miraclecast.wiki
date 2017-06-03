@@ -1,6 +1,7 @@
 * My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
 * What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
 * Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
+* How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -40,3 +41,7 @@ optional:
     - git
     - check
     - cmake
+
+### Raspberry pi instructions
+
+See details on [[raspberry pi 3]]
