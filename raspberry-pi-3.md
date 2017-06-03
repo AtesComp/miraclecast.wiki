@@ -13,9 +13,12 @@ To install you need to write it to an sdcard:
 
         $ df -h
 
+> If you connect by usb it should be /dev/sdb, by card slot it should be /dev/mmcblk
+
 - write image to sdcard
 
-        $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
+        $ sudo su -
+        $ gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
 
 [more info](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=46911)
 
