@@ -1,5 +1,7 @@
 # Running on raspberry pi 3
 
+![raspberry pi 3 screenshot](https://cloud.githubusercontent.com/assets/220968/16713135/fbe61b04-469d-11e6-8054-db58f1f8f22b.png)
+
 ## Install
 
 There's a ready to go image on [raspberry pi image](https://drive.google.com/open?id=0B6La7AoEnzRBQy04S0ZBMXF2R28)
@@ -47,10 +49,6 @@ Once connected run miraclecast commands as usual
     $ sudo miracle-sinkctl
 
 and run the interface it detects
-
-miraclecast on raspberry pi3
-
-![raspberry pi 3 screenshot ](https://cloud.githubusercontent.com/assets/220968/16713135/fbe61b04-469d-11e6-8054-db58f1f8f22b.png)
 
 ## Notes
 
