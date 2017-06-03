@@ -28,4 +28,5 @@ OS
 | Vendor   | Model         | OS           | Source | Sink |
 |----------|---------------|--------------|--------|------| 
 |Microsoft | 10            |Windows       |✓ (built-in)| | 
-|*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast | 
+|*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast |
+|arm       |[[raspberry pi 3]]|archarm           |✓ miraclecast| miraclecast | 
