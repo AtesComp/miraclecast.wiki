@@ -7,10 +7,14 @@
 There's a ready to go image on [raspberry pi image](https://drive.google.com/open?id=0B6La7AoEnzRBQy04S0ZBMXF2R28)
 
 To install you need to write it to an sdcard:
+
 - download file
 - check your sdcard dev with:
+
     $ df -h
+
 - write image to sdcard
+
     $ sudo gzip -dc ~/archarm230716.gz | dd bs=4M of=/dev/mmcblk0
 
 It should run out of the box
