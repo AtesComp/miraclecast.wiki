@@ -1,5 +1,12 @@
-Wireless Adapters
-----------------
+#Known working devices
+
+## Internal cards
+
+| Vendor   | Model|Driver|
+|----------|------|------|
+| Qualcomm | Atheros AR9287|ath9k|
+
+## Wireless Adapters
 
 | Vendor   | Model         | Interface | 802.11 Std | Bands | Bandwidth | Tested OS   | Driver/Firmware | P2P | TDLS |
 |----------|---------------|-----------|------------|-------|-----------|-------------|-----------------|----|------|
@@ -7,8 +14,8 @@ Wireless Adapters
 | Intel    | 7260 (rev 63) | PCI       | 802.11ac   | 2.4G, 5G | 867Mbps   | Linux 4.4+  | iwlmvm/iwlwifi (nl80211) + firmware-iwlwifi | GO, client, device | |
 | Alfa     | AWUS036NHA    | USB       | 802.11n    | 2.4G  | 150Mbps   | Linux 4.9   |   ath9k_htc (nl80211) + firmware-atheros | GO, client, device | |
 
-Phones
-----------------
+## Phones
+
 | Vendor   | Model         | OS           | Source       | Sink | Multi-modes |
 |----------|---------------|--------------|--------------|------|-------------|
 | HTC      | HTC 10        | Android 6, 7 | ✓ (built-in) | ✓ (WiFi-Display and Miracast Player app from Google Play) | ✓ |
@@ -16,15 +23,14 @@ Phones
 | Samsung  | Galaxy IV     | Android 5.0.5  | ✓ (built-in) | ✓ (WiFi-Display and Miracast Player app from Google Play) | ✓ |
 * Multi-modes means the wireless adapter can do Internet surfing and miracast projecting simultaneously.
 
-TVs
-----------------
+## TVs
 
 | Vendor   | Model         | OS           | Source | Sink | 
 |----------|---------------|--------------|--------|------|
 | Xiaomi   | Mi TV (?)     | Android (?)  |        |  ✓   |
 
-OS
-----------------
+## OS
+
 | Vendor   | Model         | OS           | Source | Sink |
 |----------|---------------|--------------|--------|------| 
 |Microsoft | 10            |Windows       |✓ (built-in)| | 
