@@ -3,6 +3,7 @@
 * Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
+* Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -64,3 +65,7 @@ one of them should work. You can enable again after use miraclecast with:
 
     $ sudo systemctl start NetworkManager
     $ sudo systemctl start network 
+
+### Miracast vs Chromecast
+
+Many folks see this technologies as similar but they are far from being the same (although the final result seems pretty similar) Chromecast and other technologies are based on have all the devices under same Wifi (i.e using an AP), while miracast is based on Wifi-Direct (No AP). This results in two devices communicating with the security level they decide two provide, instead of allowing access to a local network to unknow devices. Miracast is too a battery drainer for this reason, as the need to keep communication working all the time
