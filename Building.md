@@ -1,28 +1,32 @@
 # Building miraclecast
 
+## Build systems
 You have a series of options to build miraclecast. Each one is feature complete so as you will:
 
-- autotools:
+### autotools:
     
-        $ ./autogen.sh
-        $ make
-        $ make install
+    $ mkdir build
+    $ cd build
+    $ ../autogen.sh g
+    $ make
+    $ make install
+> See `g` option is for debug compilation Use `c` for optimized compilation
 
-- cmake:
+### cmake:
 
-        $ mkdir build
-        $ cd build
-        $ cmake .. 
-        $ make
-        $ make install
+    $ mkdir build
+    $ cd build
+    $ cmake .. 
+    $ make
+    $ make install
 
-- meson:
+### meson:
 
-        $ meson build --sysconfdir=/etc
-        $ cd build
-        $ ninja
-        $ ninja test
-        $ ninja install
+    $ meson build --sysconfdir=/etc
+    $ cd build
+    $ ninja
+    $ ninja test
+    $ ninja install
 
 ## Tips:
 
