@@ -5,14 +5,13 @@ You have a series of options to build miraclecast. Each one is feature complete 
 - autotools:
     
         $ ./autogen.sh
-        $ mkdir build
-        $ ./configure
         $ make
         $ make install
 
 - cmake:
 
-        $ mkdir build && cd build
+        $ mkdir build
+        $ cd build
         $ cmake .. 
         $ make
         $ make install
