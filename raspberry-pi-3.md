@@ -70,7 +70,18 @@ It has ssh and vnc enabled from boot. You can see what net raspberry gets with:
 
 connect through ssh or vnc is a easy way to interact with raspberry pi at this time, but you can always plug raspberry to a monitor and operate with a usb keyboard and mouse.
 
-Once connected run miraclecast commands as usual
+Once connected stop network (at this time normal Wifi setup is not compatible with Wifi Direct)
+
+    $ sudo systemctl stop networkd.service
+    $ sudo systemctl stop network.target
+
+> Note this means you should connect ssh or vnc through ethernet
+ 
+should be enough. Anyway, check there's no wpa_supplicant running before starting miracle-wifid with:
+
+$ ps -ef | grep wpa_supplican[t]
+
+Then run miraclecast commands as usual
 
     $ sudo miracle-wifid
     $ sudo miracle-sinkctl
