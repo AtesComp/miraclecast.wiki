@@ -53,7 +53,7 @@ For package managing I have added yaourt, a package manager for AUR (Arch linux 
 
 To update miraclecast you just need to do:
 
-    $ yaourt -S miraclecast
+    $ yaourt -S miraclecast-git
 
 > Do it at least at first install of image to stay up to date
 
