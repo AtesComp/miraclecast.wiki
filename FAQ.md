@@ -4,7 +4,7 @@
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
-* Is miraclecast compatible with Windows: (Microsoft OS support)[microsoft-os-support]
+* Is miraclecast compatible with Windows: [Microsoft OS support][microsoft-os-support]
 
 #### Does my hardware supports miraclecast requirements:
 
