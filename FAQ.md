@@ -4,6 +4,7 @@
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
+* Is miraclecast compatible with Windows: (Microsoft OS support)[microsoft-os-support]
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -71,3 +72,7 @@ one of them should work. You can enable again after use miraclecast with:
 Many people see these technologies as similar but they are far from being the same, although the final result seems pretty similar.
 
 Chromecast and other technologies (like AirPlay9 are based on have all the devices under same Wifi (i.e using an AP), while miracast is based on Wifi-Direct (No AP). This results in two devices communicating with the security level they decide two provide (maybe none at all), instead of allowing access to a local network to unknown devices. Miracast is too a battery drainer for this reason, as the need to keep communication working all the time
+
+### Microsoft OS support
+
+Windows support is still a WIP. You can find PR on #136. It is just a Q&D from reverse enginnering sessions from microsoft implementation. Is tested against Windows 10, but people reports it works with Microsoft wireless display adapter too. Feedback wellcome
