@@ -30,6 +30,11 @@ You have a series of options to build miraclecast. Each one is feature complete 
 
 ## Tips:
 
+- Usually you need to install as privilege user. There's many ways to do that, normally sudo will work
+
+    $ sudo make install
+    $ sudo ninja install
+
 - In autotools autogen.sh accepts arguments to have specific configuration:
 
   - c: compilation
