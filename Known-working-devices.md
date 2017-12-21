@@ -33,6 +33,6 @@
 
 | Vendor   | Model         | OS           | Source | Sink |
 |----------|---------------|--------------|--------|------| 
-|Microsoft | 10            |Windows       |✓ (built-in)| | 
+|Microsoft | 10            |Windows       |✓ (built-in)|✓ (built-in Connect app) | 
 |*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast |
 |arm       |[[raspberry pi 3]]|archarm           |✓ miraclecast| miraclecast | 
