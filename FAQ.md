@@ -47,7 +47,33 @@ optional:
 
 ### Raspberry pi instructions
 
-See details on [[raspberry pi 3]]
+#### Choosing an operative system
+
+The only concern when choosing a OS is that miraclecast needs a recent version of systemd (>219) On first tries to install it, raspbians was not recent enough, so I use arch arm 
+
+https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3 
+
+which is based in rpi2. These days (2017) raspbian OS (official recommended OS for raspberry pi) is based on debian stretch, and comes now with systemd 232:
+
+https://packages.debian.org/stable/systemd
+
+So you can choose whatever OS you want, just check systemd version with
+
+$ systemctl --version
+
+If it is >219 is ok
+
+#### Links to raspbian install:
+
+- Download a image:
+https://www.raspberrypi.org/downloads/raspbian/
+- Install it
+https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+- Build and compile miraclecast on it as usual
+
+See rp1/2 do not include wifi card so you need to plug one which support Wifi Direct (these days I guess all usb support that). rpi3 comes with wifi card
+
+There's a specific guide for rpi3 and arch arm [[raspberry pi 3]]
 
 ### Bring down wifi interfaces
 
