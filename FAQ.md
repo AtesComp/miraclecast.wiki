@@ -5,6 +5,7 @@
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
 * Is miraclecast compatible with Windows: [Microsoft OS support](#microsoft-os-support)
+* No service avaliable: [Install dbus policy](#install-dbus-policy)
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -102,3 +103,10 @@ Chromecast and other technologies (like AirPlay9 are based on have all the devic
 ### Microsoft OS support
 
 Windows support is still a WIP. You can find PR on [#136](https://github.com/albfan/miraclecast/pull/136). It is just a Q&D from reverse enginnering sessions from microsoft implementation. Is tested against Windows 10, but people reports it works with Microsoft wireless display adapter too. Feedback wellcome
+
+
+### Install dbus policy
+
+You need to copy the dbus policy res/org.freedesktop.miracle.conf to /etc/dbus-1/system.d/ to expose miraclecast dbus service.
+
+See all buildsystems will do this for you in the install phase (i.e. sudo make install, sudo ninja install)
