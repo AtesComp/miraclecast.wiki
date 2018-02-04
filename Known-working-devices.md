@@ -5,6 +5,7 @@
 | Vendor   | Model|Driver|
 |----------|------|------|
 | Qualcomm | Atheros AR9287|ath9k|
+| Qualcomm | Atheros AR9565|ath9k|
 
 ## Wireless Adapters
 
