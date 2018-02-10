@@ -28,11 +28,13 @@ Control a dedicated local sink via MiracleCast.
 
 ```
 
-### Detail of res avaliable
+### Detail of resolutions avaliable
 
-You need to sum them in hex, so to support 5 first resolutions CEA 
+You need to sum them in hex, so to support only 5 first resolutions CEA 
 
     01+02+08+10=1F
+
+    --res 1F,00,00
 
 ```
 $ miracle-sinkctl --help-res
