@@ -34,7 +34,9 @@ You need to sum them in hex, so to support only 5 first resolutions CEA
 
     01+02+08+10=1F
 
-    --res 1F,00,00
+e.g:
+
+    miracle-sinkctl --res 1F,00,00
 
 ```
 $ miracle-sinkctl --help-res
