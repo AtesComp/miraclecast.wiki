@@ -87,12 +87,12 @@ Check if something restarted normal wifi config. It's easy to detect because wpa
 Depending on your system there will be a series of services and target that tries to reconfig wpa_supplicant if you just kill it:
 
     $ sudo systemctl stop NetworkManager
-    $ sudo systemctl stop network
+    $ sudo systemctl stop wpa_supplicant
 
 one of them should work. You can enable again after use miraclecast with:
 
     $ sudo systemctl start NetworkManager
-    $ sudo systemctl start network 
+    $ sudo systemctl start wpa_supplicant 
 
 ### Miracast vs Chromecast
 
