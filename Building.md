@@ -7,7 +7,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
     
     $ mkdir build
     $ cd build
-    $ ../autogen.sh g
+    $ ../autogen.sh --prefix=/usr g
     $ make
     $ make install
 > See `g` option is for debug compilation Use `c` for optimized compilation
@@ -16,13 +16,13 @@ You have a series of options to build miraclecast. Each one is feature complete 
 
     $ mkdir build
     $ cd build
-    $ cmake .. 
+    $ cmake -DCMAKE_INSTALL_PREFIX=/usr .. 
     $ make
     $ make install
 
 ### meson:
 
-    $ meson build --sysconfdir=/etc
+    $ meson build --prefix=/usr --sysconfdir=/etc
     $ cd build
     $ ninja
     $ ninja test
