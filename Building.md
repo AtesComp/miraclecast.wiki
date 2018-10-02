@@ -7,7 +7,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
     
     $ mkdir build
     $ cd build
-    $ ../autogen.sh --prefix=/usr g
+    $ ../autogen.sh g --prefix=/usr
     $ make
     $ make install
 > See `g` option is for debug compilation Use `c` for optimized compilation
