@@ -6,7 +6,7 @@
 |----------|------|------|
 | Qualcomm | Atheros AR9287|ath9k|
 | Qualcomm | Atheros AR9565|ath9k|
-
+| Qualcomm | QCA6174       |ath10k|
 ## Wireless Adapters
 
 | Vendor   | Model         | Interface | 802.11 Std | Bands | Bandwidth | Tested OS   | Driver/Firmware | P2P | TDLS |
