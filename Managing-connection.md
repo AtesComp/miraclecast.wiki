@@ -1,6 +1,6 @@
-#Managing connection
+# Managing Connection
 
-Miraclecast manages p2p connection, but that should be delegated on connections manager
+MiracleCast manages p2p connection, but that should be delegated to the connections manager
 
 Screenshots from existing implementations:
 

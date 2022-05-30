@@ -1,113 +1,122 @@
-* Is my device supported? [Does my hardware supports miraclecast requirements](#Does-my-hardware-supports-miraclecast-requirements)
-* My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
-* What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
-* Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
-* How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
-* Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
-* Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
-* Is miraclecast compatible with Windows: [Microsoft OS support](#microsoft-os-support)
-* No service avaliable: [Install dbus policy](#install-dbus-policy)
+# Frequently Asked Questions
 
-#### Does my hardware supports miraclecast requirements:
+* Is my device supported? [Hardware Support](#Does-my-hardware-support-MiracleCast-requirements)
+* Is my hardware supported? [Hardware Support](#Does-my-hardware-support-MiracleCast-requirements)
+* My setup didn't work! How can I send info about my system? [Support Logs](#How-do-I-capture-support-logs)
+* What dependencies are required for Ubuntu? [Ubuntu Requirements](#What-are-the-Ubuntu-requirements)
+* Can I run MiracleCast on a Raspberry Pi? [Yes, you can!](#Can-I-run-MiracleCast-on-a-Raspberry-Pi)
+* How do I fix "Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy)"? [Preparing wireless interfaces](#Preparing-wireless-interfaces)
+* Why bother, there's Chromecast out there! [Miracast vs Chromecast](#Miracast-vs-Chromecast)
+* Is MiracleCast compatible with Windows? [Microsoft OS support](#Microsoft-OS-Support)
+* No service avaliable! [Install DBus Policy](#Install-DBus-Policy)
 
-Check it running [res/test-hardware-capabilities.sh](https://github.com/albfan/miraclecast/blob/master/res/test-hardware-capabilities.sh)
+## Does my hardware support MiracleCast requirements
 
-#### Log for support
+Check your hardware with [test-hardware-capabilities.sh](https://github.com/albfan/miraclecast/blob/master/res/test-hardware-capabilities.sh)
+
+## How do I capture support logs
 
     $ sudo journalctl -f |& tee journal.log
     $ sudo miracle-wifid --log-level trace |& tee wifid.log
     $ sudo miracle-sinkctl --log-level trace --log-journal-level trace |& tee sink.log
 
-add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue. Is handy to include exact command line used `miracle-wifid --log-level trace` `miracle-sinkctl --log-level trace run 3` etc. 
+Add `wifid.log`, `sink.log` and `journal.log` to a zip and upload to a new or existing issue. It is handy to include exact command line options used (`miracle-wifid --log-level trace`, `miracle-sinkctl --log-level trace run 3`, etc.)
 
-Security concerns: If you're afraid to upload your mac address on logs, add this filter before tee
+Security Concerns: If you want to redact your MAC address from the logs, add this filter before tee:
 
-    sed 's/..:..:..:..:..:../00:00:00:00:00:00/g'
+      sed 's/..:..:..:..:..:../00:00:00:00:00:00/g'
 
-to hide your mac address.
+    Example:
+      sudo miracle-wifid --log-level trace |& sed 's/..:..:..:..:..:../00:00:00:00:00:00/g' | tee wifid.log
 
-To provide logs for dbus you can use
+Additionally, for DBus issues, use:
 
     $ sudo dbus-monitor --system |& tee dbus.log
 
-#### Ubuntu requirements
+## What are the Ubuntu requirements
 
-    - ubuntu-restricted-extras
-    - gstreamer1.0
-    - libglib2.0-dev 
-    - libreadline-dev
-    - libudev-dev
-    - libsystemd-dev
-    - libusb-dev
-    - build-essential
+The following packages are required to compile and run MiracleCast:
 
-optional:
+- ubuntu-restricted-extras
+- gstreamer1.0
+- libglib2.0-dev
+- libreadline-dev
+- libudev-dev
+- libsystemd-dev
+- libusb-dev
+- build-essential
 
-    - git
-    - check
-    - cmake
+Optional packages:
 
-### Raspberry pi instructions
+- git
+- check
+- cmake
 
-#### Choosing an operative system
+## Can I run MiracleCast on a Raspberry Pi
 
-The only concern when choosing a OS is that miraclecast needs a recent version of systemd (>219) On first tries to install it, raspbians was not recent enough, so I use arch arm 
+### Choosing an Operating System (OS)
 
-https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3 
+A concern, when choosing a OS image, is that MiracleCast needs a recent version of systemd (>219). The Raspbian image was not recent enough.  An arch arm image had the updated systemd:
 
-which is based in rpi2. These days (2017) raspbian OS (official recommended OS for raspberry pi) is based on debian stretch, and comes now with systemd 232:
+https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3
+
+This image is based in rpi2. As of 2017, Raspbian OS (official recommended OS for raspberry pi) is based on debian stretch, and uses systemd 232 or greater:
 
 https://packages.debian.org/stable/systemd
 
-So you can choose whatever OS you want, just check systemd version with
+Choose whichever OS you want.  However, check systemd version with:
 
-$ systemctl --version
+    $ systemctl --version
 
-If it is >219 is ok
+Any version greater than 219 should work with MiracleCast.
 
-#### Links to raspbian install:
+### Links to Raspbian install:
 
 - Download a image:
 https://www.raspberrypi.org/downloads/raspbian/
-- Install it
-https://www.raspberrypi.org/documentation/installation/installing-images/README.md
-- Build and compile miraclecast on it as usual
 
-See rp1/2 do not include wifi card so you need to plug one which support Wifi Direct (these days I guess all usb support that). rpi3 comes with wifi card
+- Install it:
+https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+
+- Build and compile MiracleCast on it as usual
+
+The rpi1 and rpi2 devices do not include wireless NICs.  A wireless NIC which support WiFi Direct will need to be attached (most modern usb wireless NICs support WiFi Direct). The rpi3 devices comes with a wireless NIC
 
 There's a specific guide for rpi3 and arch arm [[raspberry pi 3]]
 
-### Bring down wifi interfaces
+### Preparing wireless interfaces
 
     Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy)
 
-Means that interface used by miraclecast is not ready to use. Normally that means that something (many times miraclecast) left a wireless interface configured without p2p
+Means that the NIC used by MiracleCast is not ready to use. Something (maybe even MiracleCast) configured a wireless NIC without p2p.
 
-Check if something restarted normal wifi config. It's easy to detect because wpa_supplicant spawned by miracast has a control interface socket configured by '-C /run/miracle/wifi/...' and wpa_supplicant by network managers normally was a '-u' (dbus interface)
+Check if something restarted the normal wifi config. This is generally easy to detect as the `wpa_supplicant` spawned by MiracleCast has a control interface socket configured using option '-C /run/miracle/wifi/...'.  The `wpa_supplicant` spawned by other network managers generally use option '-u' (a DBus interface)
 
-Depending on your system there will be a series of services and target that tries to reconfig wpa_supplicant if you just kill it:
+Depending on your system, there will be a series of services and target that tries to reconfigure `wpa_supplicant`. Stop the services:
 
     $ sudo systemctl stop NetworkManager
     $ sudo systemctl stop wpa_supplicant
 
-one of them should work. You can enable again after use miraclecast with:
+One of them should allow MiracleCast to work. When finished using MiracleCast, enable them again:
 
+    $ sudo systemctl start wpa_supplicant
     $ sudo systemctl start NetworkManager
-    $ sudo systemctl start wpa_supplicant 
+
+The recent MiracleCast executables should manage this for you.  For example, miracle-sinkctl's `set-managed` command will take a NIC identified by a link number from and return it to NetworkManager.  Also, miracle-dispctl's `-i` option will do the same for the supplied NIC id.
 
 ### Miracast vs Chromecast
 
-Many people see these technologies as similar but they are far from being the same, although the final result seems pretty similar.
+Many people see these technologies as similar. They are actually very different. However, the final result seems pretty similar.
 
-Chromecast and other technologies (like AirPlay9 are based on have all the devices under same Wifi (i.e using an AP), while miracast is based on Wifi-Direct (No AP). This results in two devices communicating with the security level they decide two provide (maybe none at all), instead of allowing access to a local network to unknown devices. Miracast is too a battery drainer for this reason, as the need to keep communication working all the time
+Chromecast and other technologies (like AirPlay) use the same wifi process (i.e., common AP).  Miracast is based on Wi-Fi Direct (No AP). This results in two devices communicating with the security level they provide (maybe none at all) instead of allowing access to a local network of unknown devices. Miracast is a "battery drainer" for this reason--it needs to keep its communication working continuously.
 
-### Microsoft OS support
+### Microsoft OS Support
 
-Windows support is still a WIP. You can find PR on [#136](https://github.com/albfan/miraclecast/pull/136). It is just a Q&D from reverse enginnering sessions from microsoft implementation. Is tested against Windows 10, but people reports it works with Microsoft wireless display adapter too. Feedback wellcome
+Windows support is still a "Work In Progress". You can find a Pull Request at [#136](https://github.com/albfan/miraclecast/pull/136). It provides a Q&D from reverse enginnering sessions from the Microsoft implementation. It is tested against Windows 10 and has been reported to works with Microsoft's wireless display adapter. Feedback is welcome.
 
 
-### Install dbus policy
+### Install DBus Policy
 
-You need to copy the dbus policy res/org.freedesktop.miracle.conf to /etc/dbus-1/system.d/ to expose miraclecast dbus service.
+Copy the DBus policy `.../res/org.freedesktop.miracle.conf` to `/etc/dbus-1/system.d/` to expose the MiracleCast DBus service.
 
-See all buildsystems will do this for you in the install phase (i.e. sudo make install, sudo ninja install)
+All build systems do this in the install phase (i.e., **sudo make install** or **sudo ninja install**)

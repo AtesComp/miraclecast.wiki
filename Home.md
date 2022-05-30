@@ -1,10 +1,10 @@
-Welcome to the miraclecast wiki!
+# Welcome to the MiracleCast Wiki!
 
 - [[Miracast]] Specification under miraclecast
 - [[Building]] How to build miraclecast
 - [[Testing and Code Coverage]] Ensure miraclecast behave as expected
 - [[Internals]] executables avaliable and features provided
-- [[Managing connection]] 
+- [[Managing connection]]
 - [[Configuration]] How to configure miraclecast
 - [[Known working devices]]
 - [[FAQ]] Frequently asked questions

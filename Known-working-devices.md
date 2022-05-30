@@ -1,12 +1,13 @@
-# Known working devices
+# Known Working Devices
 
-## Internal cards
+## Internal Cards
 
 | Vendor   | Model|Driver|
 |----------|------|------|
 | Qualcomm | Atheros AR9287|ath9k|
 | Qualcomm | Atheros AR9565|ath9k|
 | Qualcomm | QCA6174       |ath10k|
+
 ## Wireless Adapters
 
 | Vendor   | Model         | Interface | 802.11 Std | Bands | Bandwidth | Tested OS   | Driver/Firmware | P2P | TDLS |
@@ -26,14 +27,14 @@
 
 ## TVs
 
-| Vendor   | Model         | OS           | Source | Sink | 
+| Vendor   | Model         | OS           | Source | Sink |
 |----------|---------------|--------------|--------|------|
 | Xiaomi   | Mi TV (?)     | Android (?)  |        |  ✓   |
 
 ## OS
 
 | Vendor   | Model         | OS           | Source | Sink |
-|----------|---------------|--------------|--------|------| 
-|Microsoft | 10            |Windows       |✓ (built-in)|✓ (built-in Connect app) | 
+|----------|---------------|--------------|--------|------|
+|Microsoft | 10            |Windows       |✓ (built-in)|✓ (built-in Connect app) |
 |*Nix      |               |Ubuntu/Arch/Fedora|✓ miraclecast| miraclecast |
-|arm       |[[raspberry pi 3]]|archarm           |✓ miraclecast| miraclecast | 
+|arm       |[[raspberry pi 3]]|archarm           |✓ miraclecast| miraclecast |

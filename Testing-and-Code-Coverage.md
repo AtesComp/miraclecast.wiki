@@ -1,4 +1,4 @@
-# Test suite
+# Test Suite
 
 Testing is a basic feature to asure code behave as expected. Miraclecast lacks most of it, but there's already some test
 
@@ -7,7 +7,7 @@ Testing is a basic feature to asure code behave as expected. Miraclecast lacks m
 
         $ make check
 
-# Code coverage
+# Code Coverage
 
 How much code is covered by test? Code coverage can answer that
 

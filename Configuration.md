@@ -1,19 +1,21 @@
-## Configuration
+# Configuration
 
-You can configure miraclecast through option on command line or through ini files.
+You can configure miraclecast through option on the command line or through "ini" style files.
 
-In a fallback mechanishm, command line has always higher priority than ini files.
+In a fallback mechanishm, the command line always has higher priority than "ini" file settings.
 
-Take note that miraclecast daemon and controllers needs to run under super user privileges, so ini files should be created under /root dir
+The MiracleCast daemon and controllers needs to run under super-user privileges, so "ini" files should be created under the /root dir.
 
-## Honored files
+## The "ini" Files
 
-- `~/.miraclecastrc`
-- `.config/miraclecastrc`
+There are two possible "ini" files available given in the order of discovery. The first file found is used for the settings.
 
-## Options and sections
+1. `~/.config/miraclecastrc`
+2. `~/.miraclecastrc`
 
-Customizable options and sections:
+## Sections and Options
+
+Customizable sections with their options:
 
 - wifid
    - log-level
@@ -29,9 +31,10 @@ Customizable options and sections:
    - log-level
    - log-journal-level
 
-## Example contents
+## Example Contents
 
-```ini
+In the "ini" style...
+```
 [wifid]
 log-level=trace
 
@@ -43,10 +46,4 @@ rstp-port=7236
 
 [wifictl]
 log-level=trace
-
 ```
-
-## Add yours
-
-Contributions related to new customizations are always welcomed.
-

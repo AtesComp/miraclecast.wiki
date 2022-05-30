@@ -1,6 +1,6 @@
-# miracle-sinkctl
+# Miracle Sink Controller
 
-Is a controller connected to miracle-wifid which selects interface to use and manage RSTP communication, program to play audio/video screening and UIBC (input on source from sink) interaction.
+The `miracle-sinkctl` process is a controller connected to `miracle-wifid` which selects interface to use and manage RSTP communication, program to play audio/video screening and UIBC (input on source from sink) interaction.
 
 ## Options:
 
@@ -30,7 +30,7 @@ Control a dedicated local sink via MiracleCast.
 
 ### Detail of resolutions avaliable
 
-You need to sum them in hex, so to support only 5 first resolutions CEA 
+You need to sum them in hex, so to support only 5 first resolutions CEA
 
     01+02+08+10=1F
 

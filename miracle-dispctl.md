@@ -1,4 +1,6 @@
-A front-end to control `miracle-wifid` and `miracle-dispd` your used to project screen and audio to WiFi-Display sink, eg. TV, miracast dongle or `miracle-sinkctl`.
+# Miracle Display Controller
+
+A front-end to control the `miracle-wifid` and `miracle-dispd` daemons used to project screen and audio to WiFi-Display sink, eg. TV, Miracast dongle, or to `miracle-sinkctl`.
 
 Here is a example how you project your screen
 ```
@@ -25,15 +27,15 @@ Application Options:
 $ G_MESSAGES_DEBUG=all miracle-dispctl -p 00:50:56:c0:00:08 -i wlx18a6f71ec0b4
 ```
 
-`miracle-dispctl` will
+The `miracle-dispctl` process will:
 
-1. Acquire the ownership of `wlx18a6f71ec0b4` from the Network Manager (disconnected from wireless AP)
-1. Assign it to `miracle-wifid` (a temporary solution to co-exist with NM)
-    1. Then it ask `miracle-wifid` to start P2P scanning
-    1. Wait for the peer `00:50:56:c0:00:08` appearing
+1. Acquire the ownership of a virtual NIC on the `wlx18a6f71ec0b4` device using Network Manager
+1. Assign it to `miracle-wifid`
+   1. Then it ask `miracle-wifid` to start P2P scanning
+   1. Wait for the peer `00:50:56:c0:00:08` appearing
 1. Check with `miracle-dispd` to see if `00:50:56:c0:00:08` is a sink, if so
-    1. Ask `miracle-wifid` to form P2P group with the sink
+   1. Ask `miracle-wifid` to form P2P group with the sink
 1. Ask `miracle-dispd` wait for WiFi-Display session request from the sink and start streaming
 1. Wait for session ending
-    1. Unassign `wlx18a6f71ec0b4` from `miracle-wifid`
-    1. Release the ownership of `wlx18a6f71ec0b4` back to the Network Manager
+   1. Unassign virtual NIC on `wlx18a6f71ec0b4` from `miracle-wifid`
+   1. Release the ownership of the virtual NIC on `wlx18a6f71ec0b4`

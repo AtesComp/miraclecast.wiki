@@ -1,4 +1,4 @@
-# Running on raspberry pi 3
+# Running on Raspberry PI 3
 
 ![raspberry pi 3 screenshot](https://cloud.githubusercontent.com/assets/220968/16713135/fbe61b04-469d-11e6-8054-db58f1f8f22b.png)
 
@@ -59,11 +59,11 @@ To update miraclecast you just need to do:
 
 > Do it at least at first install of image to stay up to date
 
-that uses my AUR repo https://aur.archlinux.org/packages/miraclecast-git/ which is tied to master branch 
+that uses my AUR repo https://aur.archlinux.org/packages/miraclecast-git/ which is tied to master branch
 
 See yaourt is configured to don't ask anything http://kissmyarch.blogspot.com.es/2012/05/two-simple-yaourt-tips.html.
 
-It has ssh and vnc enabled from boot. You can see what net raspberry gets with: 
+It has ssh and vnc enabled from boot. You can see what net raspberry gets with:
 
     $ nmap -p 22 --open -sV 192.168.0.0/24
     $ nmap -p 5900 --open -sV 192.168.0.0/24
@@ -78,7 +78,7 @@ Once connected stop network (at this time normal Wifi setup is not compatible wi
     $ sudo systemctl stop network.target
 
 > Note this means you should connect ssh or vnc through ethernet
- 
+
 should be enough. Anyway, check there's no wpa_supplicant running before starting miracle-wifid with:
 
 $ ps -ef | grep wpa_supplican[t]

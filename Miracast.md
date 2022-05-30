@@ -1,6 +1,6 @@
 # Miracast
 
-## Intro
+## Introduction
 
 Miracast is a specification that defines how one device can share video and audio directly to other miracast aware devices
 
